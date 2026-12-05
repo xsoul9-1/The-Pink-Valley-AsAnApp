@@ -24,8 +24,6 @@ You can also browse all available versions and previous builds on the [Releases 
 
 **Note:** Check the release notes for version-specific requirements and installation instructions.
 
-## 🖼️ Preview
-
 <img width="860" height="520" alt="the_pink_valley_title_scaled_2x_pngcrushed" src="https://github.com/user-attachments/assets/f7013ca9-bbe5-46aa-89b0-bc7a54a43cca" />
 
 ## ✨ Features
@@ -126,7 +124,7 @@ Please refer to the respective projects and their licensing terms before redistr
 
 ---
 
-<img width="200" height="130" alt="image" src="https://github.com/user-attachments/assets/a5674f11-f6b7-4c73-8055-6d375d4ef40a" />
+<img width="860" height="520" alt="image" src="https://github.com/user-attachments/assets/a5674f11-f6b7-4c73-8055-6d375d4ef40a" />
 
 **Made with ❤️ to make playing THE PINK VALLEY easier.**
 
