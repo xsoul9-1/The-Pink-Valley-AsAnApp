@@ -128,4 +128,4 @@ Please refer to the respective projects and their licensing terms before redistr
 
 **Made with ❤️ to make playing THE PINK VALLEY easier.**
 
-*Enjoy your stay in the Pink Valley.* 🌸
+*Good luck finding Monono.* 🌸
